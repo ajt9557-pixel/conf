@@ -14,6 +14,11 @@ function showYes() {
   document.getElementById("cute2").style.display = "block";
   document.getElementById("cute3").style.display = "block";
 
+document.addEventListener('click', function startAudio() {
+  document.getElementById('myAudio').play();
+  document.removeEventListener('click', startAudio);
+}, { once: true });
+  
 const myaudio2 = document.getElementById("myaudio2"); 
 const context = new AudioContext();
 const source = context.createMediaElementSource(myaudio2);
