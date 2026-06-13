@@ -19,7 +19,7 @@ document.addEventListener('click', function startAudio() {
   document.removeEventListener('click', startAudio);
 }, { once: true });
   
-const myaudio2 = document.getElementById("myaudio2"); 
+const myAudio2 = document.getElementById("myAudio2"); 
 const context = new AudioContext();
 const source = context.createMediaElementSource(myaudio2);
 const gainNode = context.createGain();
